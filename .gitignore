@@ -1,0 +1,10 @@
+# Ejecutable
+/tienda
+/tienda.exe
+*.exe
+# Configuración local y secretos
+.env
+# Editor
+.vscode/
+antigravity/
+.agent/
